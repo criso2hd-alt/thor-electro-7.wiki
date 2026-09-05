@@ -1,6 +1,6 @@
 # THOR Electro 7 — Wiki
 
-A full-screen, browser-based **performance synthesizer**: a drawbar **organ**, an acoustic/electric **piano**, an analog-modeling **synth**, a master **effects** section, and a **pattern sequencer** with a piano-roll editor. Everything is synthesized live with the Web Audio API — no samples, no plugins, no install.
+A full-screen, browser-based **performance synthesizer**: a drawbar **organ**, an acoustic/electric **piano**, an analog-modeling **synth**, a master **effects** section, and a **pattern sequencer** with a piano-roll editor. Almost everything is synthesized live with the Web Audio API — the one exception is the **Grand piano**, which plays real recordings (see [[Piano]]). No plugins, no install.
 
 ### ▶ Play it now: https://thor-electro-7.pages.dev
 

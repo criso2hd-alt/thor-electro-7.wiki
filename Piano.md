@@ -2,7 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/criso2hd-alt/thor-electro-7/main/docs/wiki/panel-piano.png" width="200" align="right">
 
-Five instruments in one engine. **Grand** and **Upright** are physically-modeled strings (with hammer noise and a soundboard). **Rhodes** and **Wurlitzer** are FM electric pianos with tine/bark character and tremolo. **Clav** is a plucked, filtered clavinet.
+Five instruments in one engine. **Grand** plays **real recordings** of a Yamaha C5 grand (the [Salamander Grand Piano](https://github.com/nbrosowsky/tonejs-instruments), CC-BY) — a proper acoustic grand tone, not a model. **Upright** is a physically-modeled string. **Rhodes** and **Wurlitzer** are FM electric pianos with tine/bark character and tremolo. **Clav** is a plucked, filtered clavinet.
+
+> The Grand's samples load in the background the first time you power on (about a second on a good connection). Until they're ready, Grand notes use a synthesized fallback that sounds a little "plucked" — that's expected for the first moment only.
 
 ## Instrument select
 
@@ -12,7 +14,8 @@ Five instruments in one engine. **Grand** and **Upright** are physically-modeled
 
 | Instrument | Knob 1 (X1) | Knob 2 (X2) |
 |---|---|---|
-| **Grand / Upright** | **String Damp** — how quickly notes decay (bright & ringing → soft & muted) | **Resonance** — soundboard/body resonance |
+| **Grand** | **String Damp** — overall brightness of the sampled tone (soft & mellow → bright & open) | **Resonance** — length of the release tail when you lift a key |
+| **Upright** | **String Damp** — how quickly notes decay (bright & ringing → soft & muted) | **Resonance** — soundboard/body resonance |
 | **Rhodes** | **Bell** — level of the metallic tine "bell" transient | **Body** — tone/sustain fullness |
 | **Wurli** | **Bark** — overdrive/growl as you dig in | **Trem** — built-in tremolo depth |
 | **Clav** | **Tone** — brightness of the plucked filter | **Snap** — pickup attack "snap" |
