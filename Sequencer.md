@@ -23,7 +23,7 @@ An **8-track** pattern sequencer with tight, lookahead-scheduled timing, per-tra
 
 ## Track strips
 
-The column of 8 strips — one per track. Click a strip to **arm** it (that's the track you record into and edit in the roll). Each strip has:
+The column of track strips — one per track (8 to start). Use **+ ADD TRACK** at the bottom of the column to add more, up to **16**. Click a strip to **arm** it (that's the track you record into and edit in the roll). Each strip has:
 
 | Element | What it does |
 |---|---|
